@@ -29,6 +29,35 @@
       "name": "EGL GLSL 软件渲染基准",
       "entry": "tools/egl_luoshu/render_egl.py",
       "status": "同环境复跑通过；非平台已安装 Skill"
+    },
+    {
+      "name": "保守任务路由",
+      "entry": "tools/route_v2.py",
+      "tests": "tools/test_route_v2.py",
+      "status": "12项单测通过，计划工具非执行代理"
+    }
+  ],
+  "version": "2.0.0-rc.1",
+  "portable_specs": [
+    {
+      "name": "culture-visual",
+      "path": "skills/culture-visual/SKILL.md",
+      "status": "候选说明文件；未安装、未获生产认证"
+    },
+    {
+      "name": "building-visual",
+      "path": "skills/building-visual/SKILL.md",
+      "status": "候选说明文件；未安装、未获生产认证"
+    },
+    {
+      "name": "photo-reconstruction",
+      "path": "skills/photo-reconstruction/SKILL.md",
+      "status": "候选说明文件；未安装、未获生产认证"
+    },
+    {
+      "name": "parametric-design",
+      "path": "skills/parametric-design/SKILL.md",
+      "status": "候选说明文件；未安装、未获生产认证"
     }
   ]
 }
