@@ -1,5 +1,5 @@
 {
-  "status": "pending evidence review",
+  "status": "分层核验；不把已读取归档证据当作本轮渲染实测",
   "candidates": [
     {
       "route": "WebGPU/TSL",
@@ -20,7 +20,11 @@
       "route": "Geometry Nodes/Houdini",
       "status": "待核验",
       "evidence": null
+    },
+    {
+      "route": "严格无损栅格像素门禁",
+      "status": "合成单元测试6/6通过；真实项目使用待验",
+      "evidence": "tools/test_pixel_gate.py"
     }
   ]
 }
-
