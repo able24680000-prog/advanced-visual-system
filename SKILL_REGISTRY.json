@@ -18,6 +18,17 @@
       "name": "视频交付门禁",
       "entry": "tools/video_gate.py",
       "status": "既有真实成片与合成控制通过；非平台已安装 Skill"
+    },
+    {
+      "name": "静态 ROI 时域稳定性诊断",
+      "entry": "tools/temporal_gate.py",
+      "tests": "tools/test_temporal_gate.py",
+      "status": "候选工具；非平台已安装 Skill"
+    },
+    {
+      "name": "EGL GLSL 软件渲染基准",
+      "entry": "tools/egl_luoshu/render_egl.py",
+      "status": "同环境复跑通过；非平台已安装 Skill"
     }
   ]
 }
