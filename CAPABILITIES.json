@@ -30,6 +30,16 @@
       "route": "固定帧率视频交付门禁",
       "status": "两条既有真实成片、5项合成规格测试通过；候选，待预设规格的正式交付验证",
       "evidence": "tools/video_gate.py"
+    },
+    {
+      "route": "EGL 桌面 OpenGL / GLSL SDF 软件离屏渲染",
+      "status": "640x360 24fps 72帧；两次同环境独立进程帧哈希一致；候选，未验硬件/浏览器/真实项目",
+      "evidence": "tools/egl_luoshu/render_egl.py"
+    },
+    {
+      "route": "静态 ROI 时域稳定性诊断",
+      "status": "6项合成单测通过；渲染静帧注入控制通过；运动镜头与真实采样待验",
+      "evidence": "tools/test_temporal_gate.py"
     }
   ]
 }
