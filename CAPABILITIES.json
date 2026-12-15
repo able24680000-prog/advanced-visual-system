@@ -1,0 +1,26 @@
+{
+  "status": "pending evidence review",
+  "candidates": [
+    {
+      "route": "WebGPU/TSL",
+      "status": "待核验",
+      "evidence": null
+    },
+    {
+      "route": "Cycles/PBR",
+      "status": "待核验",
+      "evidence": null
+    },
+    {
+      "route": "3DGS/摄影测量",
+      "status": "待核验",
+      "evidence": null
+    },
+    {
+      "route": "Geometry Nodes/Houdini",
+      "status": "待核验",
+      "evidence": null
+    }
+  ]
+}
+

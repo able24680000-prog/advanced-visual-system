@@ -1,0 +1,8 @@
+{
+  "target": "授权云端执行环境",
+  "status": "按实际会话核验",
+  "gpu": null,
+  "model_access": "未验证",
+  "probe": "tools/probe_environment.py"
+}
+
