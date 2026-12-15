@@ -6,6 +6,13 @@
     "建筑写实",
     "真实世界重建",
     "参数化设计"
+  ],
+  "candidate_tools": [
+    {
+      "name": "局部改图像素门禁",
+      "entry": "tools/pixel_gate.py",
+      "tests": "tools/test_pixel_gate.py",
+      "status": "候选；非平台已安装 Skill"
+    }
   ]
 }
-
