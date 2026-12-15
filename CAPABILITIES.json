@@ -25,6 +25,11 @@
       "route": "严格无损栅格像素门禁",
       "status": "合成单元测试6/6通过；真实项目使用待验",
       "evidence": "tools/test_pixel_gate.py"
+    },
+    {
+      "route": "固定帧率视频交付门禁",
+      "status": "两条既有真实成片、5项合成规格测试通过；候选，待预设规格的正式交付验证",
+      "evidence": "tools/video_gate.py"
     }
   ]
 }
