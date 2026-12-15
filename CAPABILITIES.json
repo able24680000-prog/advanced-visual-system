@@ -40,6 +40,17 @@
       "route": "静态 ROI 时域稳定性诊断",
       "status": "6项合成单测通过；渲染静帧注入控制通过；运动镜头与真实采样待验",
       "evidence": "tools/test_temporal_gate.py"
+    },
+    {
+      "route": "720p EGL GLSL 软件离屏渲染",
+      "status": "1280x720 24fps 48帧；两次同环境原始帧及编码哈希一致；全片解码通过；非生产认证",
+      "evidence": "08_版本与进化管理/V2.0-RC1.md"
+    },
+    {
+      "route": "保守自动选型",
+      "status": "12项单元测试通过；计划工具不执行外部模型",
+      "evidence": "tools/test_route_v2.py"
     }
-  ]
+  ],
+  "version": "2.0.0-rc.1"
 }
