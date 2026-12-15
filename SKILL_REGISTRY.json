@@ -13,6 +13,11 @@
       "entry": "tools/pixel_gate.py",
       "tests": "tools/test_pixel_gate.py",
       "status": "候选；非平台已安装 Skill"
+    },
+    {
+      "name": "视频交付门禁",
+      "entry": "tools/video_gate.py",
+      "status": "既有真实成片与合成控制通过；非平台已安装 Skill"
     }
   ]
 }
